@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Slider</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Slider</h1>
+
+<div class="slider-container">
+
+    <button class="prev" onclick="prevSlide()">❮</button>
+
+    <img id="slider" src="https://picsum.photos/id/10/1200/600" alt="slider image">
+
+    <div class="caption">
+        <h2 id="title">Beautiful Mountains</h2>
+        <p id="desc">Enjoy the beauty of nature</p>
+    </div>
+
+    <button class="next" onclick="nextSlide()">❯</button>
+
+</div>
+
+<div class="dots">
+    <span class="dot active" onclick="currentSlide(0)"></span>
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+</div>
+
+<div class="thumbnails">
+    <img src="https://picsum.photos/id/10/200/100" onclick="currentSlide(0)">
+    <img src="https://picsum.photos/id/20/200/100" onclick="currentSlide(1)">
+    <img src="https://picsum.photos/id/30/200/100" onclick="currentSlide(2)">
+    <img src="https://picsum.photos/id/40/200/100" onclick="currentSlide(3)">
+    <img src="https://picsum.photos/id/50/200/100" onclick="currentSlide(4)">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
